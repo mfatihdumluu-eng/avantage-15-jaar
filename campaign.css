@@ -17,3 +17,35 @@
 .offer-filters{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.offer-filters .offer-search{flex:1;min-width:160px}.offer-select{max-width:100%;min-height:40px;padding:8px 12px;border:1px solid #ddd4cf;background:white;color:#302526;border-radius:6px;font:inherit;font-size:13px}
 .offer-toolbar{display:flex!important;flex-direction:column!important;align-items:stretch!important}.offer-categories{overflow-x:auto;flex-wrap:wrap}.offer-crop{position:relative;width:min(88%,calc(86% * var(--crop-ratio)));max-height:86%;background-repeat:no-repeat;background-color:white;z-index:1}.offer-art:before{display:none}.offer-product .offer-art{aspect-ratio:1.22}.offer-dialog .offer-art{aspect-ratio:1.04}.offer-brand{display:block;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin:5px 0 0;color:#7a2c31}.offer-product h3{margin:4px 0;font-family:inherit;font-weight:800;letter-spacing:-.025em}.offer-name-block{min-height:100px}.offer-retail-prices{display:flex!important;flex-wrap:wrap;gap:7px;margin:0}.offer-retail-tag{position:relative;background:linear-gradient(150deg,#f8212d,#b90619);border:2px solid white;box-shadow:0 2px 6px #0003;border-radius:9px 9px 9px 3px;min-width:66px;display:flex;flex-direction:column;align-items:flex-start;padding:0 9px 6px;line-height:1;color:white}.offer-retail-tag .offer-unit{display:block;background:#171717;color:white;border-radius:0 0 5px 5px;line-height:1.1;padding:3px 7px;font-size:10px;font-weight:850;max-width:100%;white-space:normal}.offer-retail-tag .offer-retail-value{color:white!important;background:transparent!important;padding:4px 0 0!important;font:italic 900 clamp(25px,2.6vw,41px)/1 Arial,sans-serif!important;letter-spacing:-.045em!important}.offer-retail-tag .offer-price-pending{padding:8px 0 2px;font-size:12px!important;color:white!important;font-style:normal!important;letter-spacing:0!important}.offer-card-bottom{align-items:end;gap:5px}.offer-card-bottom .offer-cta{flex-basis:30px;width:30px;height:30px}.offer-dialog .offer-retail-value{font-size:44px!important}.offer-dialog .offer-retail-tag{padding:0 14px 10px}.offer-dialog .offer-unit{font-size:12px}.offer-dialog-content .offer-info{text-align:left}.offer-dialog-content .offer-info h2{font-size:clamp(27px,3.5vw,47px);overflow-wrap:anywhere;text-align:left}.offer-dialog-content .offer-info p{text-align:left;margin:6px 0}.offer-dialog .offer-valid-date{color:#881422;font-weight:700}.offer-dialog .offer-description{font-size:12px;color:#695a59}.offer-dialog .offer-detail-link{margin:7px 0 0;text-align:center}.offer-demo-note{background:#fff!important;color:#6e635d!important;border-color:#e4ddd5!important}.offer-pending{font-size:12px;color:#6e635d}
 @media(max-width:650px){.offer-filters{display:grid;grid-template-columns:1fr 1fr}.offer-filters .offer-search{grid-column:1/-1;min-width:0;max-width:none}.offer-categories{flex-wrap:nowrap}.offer-brand{font-size:10px}.offer-name-block{min-height:95px}.offer-card-bottom .offer-cta{display:none}.offer-retail-prices{gap:4px}.offer-retail-tag{min-width:57px;padding:0 6px 5px}.offer-retail-tag .offer-retail-value{font-size:clamp(24px,6.5vw,36px)!important}.offer-retail-tag .offer-unit{font-size:9px;padding:3px 4px}.offer-product .offer-art{aspect-ratio:1.05}.offer-dialog .offer-art{aspect-ratio:16/10}.offer-dialog .offer-retail-value{font-size:38px!important}}
+
+/* V37 book cover, spine and reversible leaf turning */
+.camp-spread{position:relative;gap:0;perspective:1800px;overflow:visible}
+.camp-page{animation:none!important;overflow:visible;transform-style:preserve-3d;backface-visibility:visible}
+.camp-page.camp-blank{background:transparent;box-shadow:none;pointer-events:none}
+.camp-blank .camp-page-corner{display:none}
+.camp-page:not(.camp-blank)[data-side=left]{border-radius:3px 0 0 3px;box-shadow:-5px 5px 20px #0005}
+.camp-page:not(.camp-blank)[data-side=right]{border-radius:0 3px 3px 0;box-shadow:5px 5px 20px #0005}
+.camp-page:not(.camp-blank)[data-side=left]:after,.camp-page:not(.camp-blank)[data-side=right]:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:3;backface-visibility:hidden}
+.camp-page[data-side=left]:after{background:linear-gradient(90deg,transparent 95%,#0002 99%,#0004)}
+.camp-page[data-side=right]:after{background:linear-gradient(90deg,#0004,#0002 1%,transparent 5%)}
+.camp-cover{background:linear-gradient(145deg,#fffdf8 0%,white 59%,#f8e9da 100%);overflow:hidden}
+.camp-cover-content{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:8%;gap:3%;backface-visibility:hidden;overflow:hidden}
+.camp-cover-content img.camp-cover-logo{position:static;width:86%;height:13%;object-fit:contain;pointer-events:none}
+.camp-cover-content img.camp-cover-anniversary{position:static;width:66%;height:39%;object-fit:contain;pointer-events:none}
+.camp-cover-kicker{font-size:clamp(10px,1.3vw,16px);font-weight:850;letter-spacing:.3em;color:#9e1725}
+.camp-cover-content h3{margin:0!important;font-size:clamp(16px,2.4vw,36px);line-height:1.04;text-align:center;color:#8f1323}
+.camp-cover-content p{margin:0!important;color:#695052;font-size:clamp(10px,1.15vw,15px)}
+.camp-cover-content .camp-btn{font-size:clamp(11px,1vw,14px);min-height:34px;margin-top:3%;padding:8px 13px}
+.camp-page .camp-sheet-art{backface-visibility:hidden}
+.camp-page .camp-hotspot,.camp-page-corner{backface-visibility:hidden}
+.camp-turn-back{position:absolute;inset:0;transform:rotateY(180deg);backface-visibility:hidden;background:white;z-index:5;overflow:hidden}
+.camp-turn-back img{width:100%;height:100%;object-fit:contain}
+.camp-paper-back{background:#fffcf6}
+.camp-book-turning .camp-hotspot{pointer-events:none}
+.camp-page.turn-forward{transform-origin:left center!important;z-index:8;animation:av-book-forward .58s cubic-bezier(.36,.1,.25,1) both!important}
+.camp-page.turn-backward{transform-origin:right center!important;z-index:8;animation:av-book-backward .58s cubic-bezier(.36,.1,.25,1) both!important}
+@keyframes av-book-forward{0%{transform:rotateY(0)}55%{transform:rotateY(-100deg);filter:brightness(.85)}100%{transform:rotateY(-180deg)}}
+@keyframes av-book-backward{0%{transform:rotateY(0)}55%{transform:rotateY(100deg);filter:brightness(.85)}100%{transform:rotateY(180deg)}}
+.camp-address-hotspot:hover,.camp-address-hotspot:focus-visible{background:#b714271a!important;border-color:#b71427!important}
+@media(max-width:550px){.camp-cover-content{gap:2%}.camp-cover-content .camp-btn{padding:5px 10px}}
+@media(prefers-reduced-motion:reduce){.camp-page.turn-forward,.camp-page.turn-backward{animation:none!important}}

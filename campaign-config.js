@@ -6,6 +6,13 @@ window.AV_CAMPAIGN = {
   "locale": "Europe/Amsterdam",
   "pages": [
     {
+      "id": "cover",
+      "cover": true,
+      "width": 1080,
+      "height": 1440,
+      "hotspots": []
+    },
+    {
       "id": 2,
       "image": "folder/page-2.jpg",
       "width": 1080,
@@ -689,7 +696,99 @@ window.AV_CAMPAIGN = {
       "image": "folder/page-16.jpg",
       "width": 1080,
       "height": 1440,
-      "hotspots": []
+      "hotspots": [],
+      "addresses": [
+        {
+          "name": "Avantage Wielwijk",
+          "address": "Admiraalsplein 68-70, 3317 BC Dordrecht",
+          "storeId": 1,
+          "x": 76,
+          "y": 309,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Rivierenplein",
+          "address": "Rivierenplein 20, 3313 HD Dordrecht",
+          "storeId": 2,
+          "x": 553,
+          "y": 309,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Breda",
+          "address": "Charleroistraat 172, 4826 LP Breda",
+          "storeId": 3,
+          "x": 76,
+          "y": 542,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Doner & Bakkerij",
+          "address": "Admiraalsplein 92, 3317 BC Dordrecht",
+          "storeId": null,
+          "x": 553,
+          "y": 542,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Bergen op Zoom",
+          "address": "Piusplein 12, 4621 EM Bergen op Zoom",
+          "storeId": 5,
+          "x": 76,
+          "y": 775,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Utrecht",
+          "address": "Van Heuven Goedhartlaan 77a, 3527 CG Utrecht",
+          "storeId": 4,
+          "x": 553,
+          "y": 775,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Tilburg",
+          "address": "Wilhelminapark 48, 5041 ED Tilburg",
+          "storeId": 6,
+          "x": 76,
+          "y": 1008,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Eindhoven",
+          "address": "Sint Petrus Canisiuslaan 49, 5645 GC Eindhoven",
+          "storeId": 7,
+          "x": 553,
+          "y": 1008,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Gorinchem",
+          "address": "Piazza Center 95, 4204 BT Gorinchem",
+          "storeId": 9,
+          "x": 76,
+          "y": 1242,
+          "w": 455,
+          "h": 224
+        },
+        {
+          "name": "Avantage Schiedam",
+          "address": "’s-Gravelandseweg 600, 3119 NA Schiedam",
+          "storeId": 8,
+          "x": 553,
+          "y": 1242,
+          "w": 455,
+          "h": 224
+        }
+      ]
     }
   ],
   "labels": {
