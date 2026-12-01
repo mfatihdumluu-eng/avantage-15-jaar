@@ -12,3 +12,36 @@
 @media(max-width:420px){.v26 .hero-visual{min-height:245px}.v26 .hero h1{font-size:clamp(49px,13vw,74px)}.v26 #reis .arrow{flex-basis:38px;height:38px}.v26 #reis .dot:after{width:8px;height:8px}.v26 #reis .dot.active:after{width:12px;height:12px}.v26 .hero-jubilee{width:42%}}
 
 .v26 .exp-footer{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:45px 6% 20px}.v26 .footer-brand img{width:150px;background:#fff}.v26 .footer-brand p{max-width:32ch;color:#fff2e9;font-size:14px}.v26 .footer-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center}.v26 .footer-nav a{color:white;font-size:14px}.v26 .footer-nav a:hover{text-decoration:underline}.v26 .footer-bottom{grid-column:1/-1;border-top:1px solid #ffffff50;padding-top:16px;display:flex;justify-content:space-between;align-items:center;color:#fff}@media(max-width:650px){.v26 .exp-footer{grid-template-columns:1fr;gap:20px}.v26 .footer-bottom{flex-wrap:wrap;gap:12px}}
+
+/* V27 cinematic motion: fixed geometry, layered photographs, accessible controls */
+.v26 .premium-hero .hero-visual{isolation:isolate}
+.v26 .hero-motion-stage{position:absolute;inset:0;overflow:hidden;touch-action:pan-y;z-index:0;background:#65101c}
+.v26 .hero-motion-stage .motion-slide{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;opacity:0;transform:scale(1.02);transition:opacity 1.15s cubic-bezier(.22,.61,.36,1);animation:none;will-change:opacity,transform;pointer-events:none}
+.v26 .hero-motion-stage .motion-slide.is-current{opacity:1;animation:av-cinematic-zoom 8.5s cubic-bezier(.18,.55,.42,1) both}
+@keyframes av-cinematic-zoom{0%{transform:scale(1.015) translate3d(0,0,0)}100%{transform:scale(1.10) translate3d(-1.1%,.5%,0)}}
+.v26 .hero-motion-stage.motion-paused .motion-slide{animation-play-state:paused}
+.v26 .hero-motion-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,#26070bc9 0%,transparent 35%),linear-gradient(90deg,#98102135,transparent 35%)}
+.v26 .hero-visual:after{z-index:1;pointer-events:none}
+.v26 .hero-visual .hero-jubilee{z-index:3;bottom:15%;right:5%;width:32%;max-width:250px;animation:av-logo-enter .9s .25s ease both}
+@keyframes av-logo-enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.v26 .hero-motion-caption{position:absolute;bottom:14%;left:5%;z-index:3;color:#fff;max-width:52%;pointer-events:none}
+.v26 .hero-motion-caption span{display:block;color:#f4d395;font-size:11px;font-weight:700;letter-spacing:.18em;margin-bottom:5px}
+.v26 .hero-motion-caption strong{display:block;font:400 clamp(18px,2.4vw,36px)/1.1 Georgia,serif;text-shadow:0 2px 8px #0005}
+.v26 .hero-motion-controls{position:absolute;left:5%;bottom:4.5%;display:flex;align-items:center;gap:7px;z-index:4}
+.v26 .hero-motion-controls button{width:36px;height:36px;display:grid;place-items:center;line-height:1;font-size:21px;color:#fff;border:1px solid #ffffff85;border-radius:50%;background:#410c17a8;padding:0;flex-shrink:0}
+.v26 .hero-motion-controls button:hover{background:#b71427;border-color:#fff}
+.v26 .hero-motion-dots{display:flex;align-items:center;gap:2px}
+.v26 .hero-motion-dots button{width:24px;height:36px;background:transparent;border:0}
+.v26 .hero-motion-dots button:after{content:'';display:block;width:7px;height:7px;border-radius:50%;background:#ffffff80}
+.v26 .hero-motion-dots button.active:after{width:10px;height:10px;background:#fff;box-shadow:0 0 0 2px #ffffff50}
+.v26 .hero-motion-progress{position:absolute;bottom:0;left:0;right:0;height:3px;background:#ffffff25;z-index:4;overflow:hidden}
+.v26 .hero-motion-progress span{display:block;width:100%;height:100%;background:#f3cb83;transform-origin:left;transform:scaleX(0)}
+.v26 .hero-motion-progress span.running{animation:av-motion-progress 6.5s linear forwards}
+@keyframes av-motion-progress{to{transform:scaleX(1)}}
+.v26 .hero-visual>small{z-index:4;bottom:4.5%;right:3%;max-width:35%;font-size:9px;text-align:right;background:#410c178c}
+.v26 .hero-copy>*{animation:av-copy-in .8s cubic-bezier(.2,.7,.25,1) both}
+.v26 .hero-copy h1{animation-delay:.1s}.v26 .hero-copy p{animation-delay:.2s}.v26 .hero-copy .hero-actions{animation-delay:.3s}
+@keyframes av-copy-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.v26 .hero-motion-caption strong{font-size:clamp(20px,4vw,34px)}.v26 .hero-visual .hero-jubilee{width:29%;bottom:20%}.v26 .hero-motion-caption{bottom:20%}.v26 .hero-visual>small{max-width:30%;font-size:9px}}
+@media(max-width:420px){.v26 .hero-motion-controls{left:4%;bottom:5%;gap:3px}.v26 .hero-motion-controls button{width:31px;height:31px;font-size:18px}.v26 .hero-motion-dots button{width:21px}.v26 .hero-motion-caption{bottom:23%;left:4%}.v26 .hero-visual .hero-jubilee{width:33%;bottom:23%;padding:5px}.v26 .hero-visual>small{max-width:29%;font-size:8px;line-height:1.15}}
+@media(prefers-reduced-motion:reduce){.v26 .hero-motion-stage .motion-slide,.v26 .hero-copy>*,.v26 .hero-visual .hero-jubilee{animation:none!important;transition:none!important}.v26 .hero-motion-progress span{animation:none!important}}
