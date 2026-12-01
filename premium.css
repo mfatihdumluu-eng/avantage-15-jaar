@@ -45,3 +45,15 @@
 @media(max-width:850px){.v26 .hero-motion-caption strong{font-size:clamp(20px,4vw,34px)}.v26 .hero-visual .hero-jubilee{width:29%;bottom:20%}.v26 .hero-motion-caption{bottom:20%}.v26 .hero-visual>small{max-width:30%;font-size:9px}}
 @media(max-width:420px){.v26 .hero-motion-controls{left:4%;bottom:5%;gap:3px}.v26 .hero-motion-controls button{width:31px;height:31px;font-size:18px}.v26 .hero-motion-dots button{width:21px}.v26 .hero-motion-caption{bottom:23%;left:4%}.v26 .hero-visual .hero-jubilee{width:33%;bottom:23%;padding:5px}.v26 .hero-visual>small{max-width:29%;font-size:8px;line-height:1.15}}
 @media(prefers-reduced-motion:reduce){.v26 .hero-motion-stage .motion-slide,.v26 .hero-copy>*,.v26 .hero-visual .hero-jubilee{animation:none!important;transition:none!important}.v26 .hero-motion-progress span{animation:none!important}}
+
+/* V28 linked section slides, no logo overlay */
+.v26 .hero-visual .hero-jubilee{display:none!important}
+.v26 .hero-motion-stage .hero-motion-hit{position:absolute;inset:0;z-index:2;display:block;cursor:pointer;touch-action:pan-y}
+.v26 .hero-motion-caption{bottom:15%;left:5%;max-width:90%;pointer-events:auto;color:#fff;text-decoration:none;display:flex;flex-direction:column;align-items:flex-start;gap:6px;cursor:pointer}
+.v26 .hero-motion-caption strong{font-size:clamp(28px,4.2vw,62px);line-height:1.04;max-width:100%;text-wrap:balance}
+.v26 .hero-motion-caption .hero-motion-visit{display:inline-flex;align-items:center;color:#fff;font-size:12px;letter-spacing:.04em;border-bottom:1px solid #e8c88c;padding-bottom:4px;margin:6px 0 0}
+.v26 .hero-motion-caption:hover .hero-motion-visit{text-decoration:none;border-color:white}
+.v26 .hero-motion-shade{background:linear-gradient(0deg,#26070be8 0%,#26070b85 23%,transparent 62%),linear-gradient(90deg,#98102125,transparent 35%)}
+.v26 .hero-motion-controls{gap:7px}
+@media(max-width:850px){.v26 .hero-motion-caption{bottom:18%;max-width:92%}.v26 .hero-motion-caption strong{font-size:clamp(27px,6vw,48px)}}
+@media(max-width:420px){.v26 .hero-motion-caption{bottom:22%;gap:3px}.v26 .hero-motion-caption strong{font-size:clamp(25px,7vw,34px)}.v26 .hero-motion-caption .hero-motion-visit{margin-top:2px;font-size:11px}.v26 .hero-motion-controls{gap:3px}.v26 .hero-motion-dots button{width:18px}}
