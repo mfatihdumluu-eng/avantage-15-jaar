@@ -32,3 +32,13 @@ dialog.av40-list{box-sizing:border-box!important;width:min(620px,calc(100vw - 28
 .av40-empty{padding:20px 0;color:#786663}.av40-unknown{color:#786663;font-size:12px;margin-bottom:12px}
 .camp-share-dialog>.camp-btn{margin-top:8px!important}
 @media(max-width:600px){.offer-product .av40-price .offer-retail-value{font-size:clamp(24px,6vw,33px)!important}.offer-product .offer-retail-prices:has(.av40-price:nth-child(2)) .offer-retail-value{font-size:clamp(20px,5vw,27px)!important}.offer-product .av40-price{padding:11px 6px 6px!important}.offer-product .av40-price .offer-unit{font-size:8px!important;padding:3px 5px!important}.av-product-v39 .av40-price .offer-retail-value{font-size:42px!important}.av40-list-head{padding:17px!important}.av40-list-items{padding:0 16px}.av40-list-foot{padding:16px}.av40-list .av40-item{grid-template-columns:minmax(0,1fr) auto;gap:8px}.av40-line-price{grid-column:2;grid-row:2}.av40-list-actions{grid-template-columns:1fr}}
+
+/* V41: responsive filter controls and editable image framing */
+.offer-filters{display:grid!important;grid-template-columns:minmax(0,2fr) minmax(155px,1fr) minmax(150px,1fr);gap:10px!important;width:100%;min-width:0}
+.offer-filters .offer-search,.offer-filters .offer-select{box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;height:44px!important;margin:0!important;border-radius:8px!important;background:#fff!important;padding:10px 12px!important;font-size:13px!important}
+.offer-filters .offer-select{overflow:hidden;text-overflow:ellipsis}
+.offer-filters .offer-select:disabled{opacity:.55}
+.offer-art{overflow:hidden!important}
+.offer-art .offer-custom-image{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;padding:12px!important;box-sizing:border-box!important;transition:none!important}
+.offer-product:hover .offer-art .offer-custom-image{transition:none!important}
+@media(max-width:700px){.offer-filters{grid-template-columns:repeat(2,minmax(0,1fr))!important}.offer-filters .offer-search{grid-column:1/-1}}

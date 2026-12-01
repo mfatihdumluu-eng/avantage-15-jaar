@@ -1,4 +1,4 @@
-/* Source: supplied 15-year campaign posters. Missing prices remain null. */
+/* Approved campaign products. Set image to uploaded image path; imageFrame controls positioning and scale. */
 window.AV_OFFERS = [
   {
     "id": "lams-voorspan",
@@ -27,6 +27,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -56,6 +64,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -85,6 +101,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -114,6 +138,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -146,6 +178,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -178,6 +218,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -210,6 +258,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -239,6 +295,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -268,6 +332,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -297,6 +369,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -326,6 +406,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -355,6 +443,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -384,6 +480,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -413,6 +517,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -442,6 +554,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -471,6 +591,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -500,6 +628,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -529,6 +665,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -558,6 +702,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -587,6 +739,14 @@ window.AV_OFFERS = [
       "nl": "De folder vermeldt Şafak en 700 g; de afgebeelde verpakking vermeldt Pizzarino en ±2 kg. Controleer het product in de winkel.",
       "tr": "Afişte Şafak ve 700 g, ambalaj görselinde Pizzarino ve ±2 kg yazıyor. Ürün bilgisi teyit edilmeli.",
       "en": "The leaflet says Şafak and 700 g; the pictured pack says Pizzarino and ±2 kg. Product details need confirmation."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -616,6 +776,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -645,6 +813,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -674,6 +850,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -703,6 +887,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -732,6 +924,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -761,6 +961,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -790,6 +998,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -819,6 +1035,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -848,6 +1072,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -877,6 +1109,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -906,6 +1146,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -935,6 +1183,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -964,6 +1220,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -993,6 +1257,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1022,6 +1294,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1051,6 +1331,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1080,6 +1368,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1109,6 +1405,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1138,6 +1442,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1167,6 +1479,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1196,6 +1516,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1225,6 +1553,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1254,6 +1590,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1283,6 +1627,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1312,6 +1664,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1341,6 +1701,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1370,6 +1738,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1399,6 +1775,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1428,6 +1812,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1457,6 +1849,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1486,6 +1886,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1515,6 +1923,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1544,6 +1960,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1573,6 +1997,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1602,6 +2034,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1631,6 +2071,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1660,6 +2108,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1689,6 +2145,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1718,6 +2182,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1747,6 +2219,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1776,6 +2256,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1805,6 +2293,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1834,6 +2330,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1863,6 +2367,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1892,6 +2404,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1921,6 +2441,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1950,6 +2478,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -1979,6 +2515,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -2008,6 +2552,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -2037,6 +2589,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -2066,6 +2626,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -2095,6 +2663,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   },
   {
@@ -2124,6 +2700,14 @@ window.AV_OFFERS = [
       "nl": "Uit de jubileumfolder · 5 t/m 7 december 2026.",
       "tr": "15. yıl afişinden · 5–7 Aralık 2026.",
       "en": "From the anniversary leaflet · 5–7 December 2026."
+    },
+    "imageFrame": {
+      "fit": "contain",
+      "x": 50,
+      "y": 50,
+      "zoom": 1,
+      "offsetX": 0,
+      "offsetY": 0
     }
   }
 ];
