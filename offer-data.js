@@ -9,7 +9,7 @@ window.AV_OFFERS = [
       "en": "Tomatoes"
     },
     "size": "1 kg",
-    "price": 1.49,
+    "price": null,
     "art": "tomato",
     "image": null,
     "demo": true,
@@ -29,7 +29,7 @@ window.AV_OFFERS = [
       "en": "Oranges"
     },
     "size": "2 kg",
-    "price": 2.99,
+    "price": null,
     "art": "orange",
     "image": null,
     "demo": true,
@@ -49,7 +49,7 @@ window.AV_OFFERS = [
       "en": "Cucumber"
     },
     "size": "1 st / adet / pc",
-    "price": 0.79,
+    "price": null,
     "art": "cucumber",
     "image": null,
     "demo": true,
@@ -69,7 +69,7 @@ window.AV_OFFERS = [
       "en": "Chicken breast"
     },
     "size": "1 kg",
-    "price": 6.99,
+    "price": null,
     "art": "chicken",
     "image": null,
     "demo": true,
@@ -89,7 +89,7 @@ window.AV_OFFERS = [
       "en": "Minced beef"
     },
     "size": "500 g",
-    "price": 4.49,
+    "price": null,
     "art": "beef",
     "image": null,
     "demo": true,
@@ -109,7 +109,7 @@ window.AV_OFFERS = [
       "en": "Yogurt"
     },
     "size": "1 kg",
-    "price": 1.99,
+    "price": null,
     "art": "yogurt",
     "image": null,
     "demo": true,
@@ -129,7 +129,7 @@ window.AV_OFFERS = [
       "en": "White cheese"
     },
     "size": "400 g",
-    "price": 2.99,
+    "price": null,
     "art": "cheese",
     "image": null,
     "demo": true,
@@ -149,7 +149,7 @@ window.AV_OFFERS = [
       "en": "Rice"
     },
     "size": "1 kg",
-    "price": 1.99,
+    "price": null,
     "art": "rice",
     "image": null,
     "demo": true,
@@ -169,7 +169,7 @@ window.AV_OFFERS = [
       "en": "Sunflower oil"
     },
     "size": "1 L",
-    "price": 1.79,
+    "price": null,
     "art": "oil",
     "image": null,
     "demo": true,
@@ -189,7 +189,7 @@ window.AV_OFFERS = [
       "en": "Pasta"
     },
     "size": "500 g",
-    "price": 0.99,
+    "price": null,
     "art": "pasta",
     "image": null,
     "demo": true,
@@ -209,7 +209,7 @@ window.AV_OFFERS = [
       "en": "Apple juice"
     },
     "size": "1 L",
-    "price": 1.29,
+    "price": null,
     "art": "juice",
     "image": null,
     "demo": true,
@@ -229,7 +229,7 @@ window.AV_OFFERS = [
       "en": "Mineral water"
     },
     "size": "6 × 500 ml",
-    "price": 2.49,
+    "price": null,
     "art": "water",
     "image": null,
     "demo": true,
@@ -249,7 +249,7 @@ window.AV_OFFERS = [
       "en": "Frozen fries"
     },
     "size": "1 kg",
-    "price": 2.49,
+    "price": null,
     "art": "fries",
     "image": null,
     "demo": true,
@@ -269,7 +269,7 @@ window.AV_OFFERS = [
       "en": "Frozen vegetables"
     },
     "size": "750 g",
-    "price": 1.99,
+    "price": null,
     "art": "veg",
     "image": null,
     "demo": true,
@@ -289,7 +289,7 @@ window.AV_OFFERS = [
       "en": "Dishwashing liquid"
     },
     "size": "750 ml",
-    "price": 1.49,
+    "price": null,
     "art": "soap",
     "image": null,
     "demo": true,
@@ -309,7 +309,7 @@ window.AV_OFFERS = [
       "en": "Kitchen towels"
     },
     "size": "2 rollen / rulo / rolls",
-    "price": 1.99,
+    "price": null,
     "art": "paper",
     "image": null,
     "demo": true,

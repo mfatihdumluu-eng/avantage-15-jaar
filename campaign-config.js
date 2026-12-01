@@ -1,0 +1,1 @@
+window.AV_CAMPAIGN={theme:'anniversary',start:'2026-12-05',end:'2026-12-07',approved:false,locale:'Europe/Amsterdam',pages:Array.from({length:15},(_,i)=>({id:i+2,image:null,width:1080,height:1440,hotspots:[]})),labels:{anniversary:{nl:'15 JAAR ACTIE',tr:'15. YIL FIRSATI',en:'15 YEAR OFFER'},normal:{nl:'ACTIE',tr:'KAMPANYA',en:'OFFER'}}};
